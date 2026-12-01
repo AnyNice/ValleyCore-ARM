@@ -1,0 +1,23 @@
+services:
+  valleycore-arm:
+    build: .
+    image: valleycore-arm:arm64
+    container_name: valleycore-arm
+    environment:
+      - DISPLAY_STACK=off
+      # VNC 密码占位：部署时务必改成你自己的密码（开启画面栈时生效）
+      - VNC_PASSWORD=changeme
+      - LIBGL_ALWAYS_SOFTWARE=1
+      - ALSOFT_DRIVERS=null
+      - SDL_AUDIODRIVER=dummy
+    volumes:
+      - ./entrypoint.sh:/entrypoint.sh
+      - ./game:/game
+      - ./saves:/root/.config/StardewValley
+    ports:
+      - "24644:24642/udp"
+      - "5901:5900"
+      - "5801:5800"
+    mem_limit: 2g
+    cpus: 2.0
+    restart: "no"

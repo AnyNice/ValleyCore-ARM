@@ -1,0 +1,16 @@
+# 游戏本体与存档：部署者自备正版游戏文件，禁止入库
+game/
+saves/
+v1-backup/
+
+# 本地 Docker 配置与运行产物
+.dockerhome/
+*.log
+ErrorLogs/
+
+# 编译产物与中间包
+*.dll
+*.nupkg
+*.tar.gz
+build/libs/
+cscapp/

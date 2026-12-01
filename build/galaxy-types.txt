@@ -1,0 +1,12 @@
+Galaxy.Api.GalaxyID
+Galaxy.Api.IAuthListener
+Galaxy.Api.IGameJoinRequestedListener
+Galaxy.Api.ILobbyCreatedListener
+Galaxy.Api.ILobbyDataListener
+Galaxy.Api.ILobbyDataRetrieveListener
+Galaxy.Api.ILobbyEnteredListener
+Galaxy.Api.ILobbyLeftListener
+Galaxy.Api.ILobbyMemberStateListener
+Galaxy.Api.IOperationalStateChangeListener
+Galaxy.Api.IRichPresenceListener
+Galaxy.Api.ISpecificUserDataListener

@@ -1,0 +1,16 @@
+services:
+  vc-watchdog:
+    build: .
+    container_name: vc-watchdog
+    network_mode: host
+    cap_add:
+      - NET_RAW
+    environment:
+      - TZ=Asia/Shanghai
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock
+      - ./:/hibernate
+      - "../game/Mods/Always On Server:/aos:ro"
+    command: ["sh", "/hibernate/watchdog.sh"]
+    restart: unless-stopped
+    mem_limit: 64m
